@@ -1,0 +1,202 @@
+   body {
+        background: linear-gradient(135deg, #02194c, #000000);
+        color: #479860;
+        min-height: 100vh;
+        margin: 0;
+        padding: 20px;
+        font-family: 'High Tower Text', serif;
+        counter-reset: section;
+        transition: background 0.3s, color 0.3s;
+      }
+      h4 { color: #d9e0e5; text-align: center; }
+      .section {
+        margin: 20px 0;
+        padding: 20px;
+        border-radius: 12px;
+        background: rgba(255,255,255,0.05);
+        transition: transform 0.25s ease, box-shadow 0.25s ease, background 0.25s ease;
+      }
+      .section:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 16px 30px rgba(0,0,0,0.25);
+        background: rgba(255,255,255,0.12);
+      }
+      .section::before {
+        counter-increment: section;
+        content: counter(section);
+        display: inline-block;
+        width: 30px; height: 30px;
+        background: #479860; color: #010100;
+        border-radius: 50%;
+        text-align: center; line-height: 30px;
+        margin-right: 10px;
+        font-weight: bold; font-size: 18px;
+      }
+      p, li, td { color: #656d77; }
+      hr { border: 0; border-top: 1px solid rgb(77,119,52); margin: 20px 0; }
+      ul {
+        padding: 12px 18px;
+        border: 1px solid rgba(255,255,255,0.18);
+        border-radius: 10px;
+        background: rgba(255,255,255,0.04);
+        counter-reset: item;
+      }
+      li { list-style: none; }
+      li::before {
+        counter-increment: item;
+        content: counter(item);
+        display: inline-block;
+        width: 20px; height: 20px;
+        background: #474a98; color: #aaca1c;
+        border-radius: 50%;
+        text-align: center; line-height: 20px;
+        margin-right: 10px;
+        font-size: 12px; font-weight: bold;
+      }
+      p {
+        border-left: 4px solid rgba(50,78,121,0.8);
+        padding-left: 14px; margin: 16px 0;
+      }
+      table {
+        width: 100%;
+        border-collapse: collapse;
+        background: rgba(255,255,255,0.1);
+        border: 1px solid rgba(255,255,255,0.18);
+        box-shadow: 0 8px 20px rgba(0,0,0,0.12);
+        border-radius: 12px; overflow: hidden;
+      }
+      th, td {
+        padding: 8px;
+        border: 1px solid rgba(255,255,255,0.12);
+        transition: background 0.2s ease, color 0.2s ease;
+      }
+      th {
+        background: rgba(255,255,255,0.15);
+        color: #d9e0e5;
+        text-transform: uppercase; letter-spacing: 0.05em;
+      }
+      tbody tr:nth-child(even) td { background: rgba(255,255,255,0.06); }
+      tbody tr:hover td { background: rgba(255,255,255,0.14); color: #ffffff; }
+      a {
+        color: #82c0ff; text-decoration: none; font-weight: 600;
+        transition: color 0.2s ease;
+      }
+      a:hover { color: #d9e0e5; text-decoration: underline; }
+      img {
+        border-radius: 8px; max-width: 100%;
+        border: 1px solid rgba(103,92,201,0.865);
+        box-shadow: 0 8px 18px rgba(0,0,0,0.3);
+        transition: transform 0.25s ease, box-shadow 0.25s ease;
+        display: block; margin: 0 auto;
+      }
+      img:hover { transform: translateY(-3px) scale(1.02); box-shadow: 0 12px 24px rgba(0,0,0,0.35); }
+
+      /* ── FEATURE 1: SKILLS TOGGLE ── */
+      .skill-item {
+        cursor: pointer;
+        padding: 10px 12px;
+        border-radius: 8px;
+        margin: 6px 0;
+        transition: background 0.2s;
+        list-style: none;
+      }
+      .skill-item:hover { background: rgba(255,255,255,0.1); }
+      .skill-item::before { content: none !important; } /* override counter */
+      .skill-name { font-weight: bold; color: #82c0ff; }
+      .skill-arrow { float: right; color: #479860; font-size: 12px; }
+      .skill-details {
+        margin-top: 8px;
+        font-size: 0.9em;
+        color: #aac4ff;
+        padding: 8px 12px;
+        background: rgba(255,255,255,0.05);
+        border-radius: 6px;
+        border-left: 3px solid #479860;
+      }
+      .hidden { display: none; }
+
+      /* ── FEATURE 2: SORT BUTTON ── */
+      #sort-year-btn {
+        display: block;
+        margin: 12px 0;
+        padding: 8px 18px;
+        background: #2266cc; color: #fff;
+        border: none; border-radius: 8px;
+        cursor: pointer; font-size: 14px;
+        transition: background 0.2s;
+      }
+      #sort-year-btn:hover { background: #1c57aa; }
+
+      /* ── FEATURE 3: HOBBIES READ MORE ── */
+      .hobby-item { margin: 12px 0; list-style: none; }
+      .hobby-item::before { content: none !important; }
+      .hobby-text { color: #656d77; }
+      .read-toggle {
+        color: #82c0ff; cursor: pointer;
+        background: none; border: none;
+        font-size: 0.85em; text-decoration: underline;
+        margin-left: 6px; padding: 0;
+      }
+      .read-toggle:hover { color: #d9e0e5; }
+
+      /* ── FEATURE 5: SCROLL TO TOP ── */
+      #scroll-top-btn {
+        display: none;
+        position: fixed;
+        bottom: 30px; right: 30px;
+        background: #2266cc; color: #fff;
+        border: none; border-radius: 50%;
+        width: 48px; height: 48px;
+        font-size: 22px; cursor: pointer;
+        z-index: 999;
+        box-shadow: 0 4px 14px rgba(0,0,0,0.5);
+        transition: background 0.2s;
+      }
+      #scroll-top-btn:hover { background: #1c57aa; }
+
+      /* ── FEATURE 6: DARK / LIGHT MODE ── */
+      #mode-toggle-btn {
+        position: fixed;
+        top: 18px; right: 18px;
+        background: #2266cc; color: #fff;
+        border: none; padding: 8px 16px;
+        border-radius: 20px; cursor: pointer;
+        font-size: 13px; z-index: 998;
+        box-shadow: 0 2px 8px rgba(0,0,0,0.4);
+        transition: background 0.2s;
+      }
+      #mode-toggle-btn:hover { background: #1c57aa; }
+
+      /* Light mode overrides — JS toggles .light-mode on <body> */
+      body.light-mode {
+        background: linear-gradient(135deg, #f5f7fa, #e8f1f5) !important;
+        color: #1a1a2e !important;
+      }
+      body.light-mode .section {
+        background: rgba(255,255,255,0.7) !important;
+        border: 1px solid rgba(0,0,0,0.1) !important;
+        box-shadow: 0 2px 8px rgba(0,0,0,0.08) !important;
+      }
+      body.light-mode .section:hover {
+        background: rgba(255,255,255,0.9) !important;
+        box-shadow: 0 8px 20px rgba(137, 132, 132, 0.12) !important;
+      }
+      body.light-mode p,
+      body.light-mode li,
+      body.light-mode td,
+      body.light-mode .hobby-text { color: #2c3e50 !important; }
+      body.light-mode h4 { color: #1a3a52 !important; }
+      body.light-mode .skill-details { color: #2c3e50 !important; background: rgba(200,220,240,0.3) !important; border-left: 3px solid #2266cc !important; }
+      body.light-mode .skill-name { color: #2266cc !important; }
+      body.light-mode .skill-arrow { color: #479860 !important; }
+      body.light-mode th { color: #ffffff !important; background: #2266cc !important; }
+      body.light-mode table { background: rgba(255,255,255,0.5) !important; border: 1px solid rgba(0,0,0,0.1) !important; }
+      body.light-mode tbody tr:nth-child(even) td { background: rgba(34,102,204,0.05) !important; }
+      body.light-mode tbody tr:hover td { background: rgba(34,102,204,0.1) !important; color: #1a1a2e !important; }
+      body.light-mode a { color: #2266cc !important; }
+      body.light-mode a:hover { color: #1c57aa !important; text-decoration: underline !important; }
+      body.light-mode #mode-toggle-btn { background: #2266cc; }
+      body.light-mode #sort-year-btn { background: #2266cc; }
+      body.light-mode .read-toggle { color: #2266cc !important; }
+
+  

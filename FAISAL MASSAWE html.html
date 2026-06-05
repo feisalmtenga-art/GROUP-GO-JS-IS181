@@ -1,0 +1,156 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Faisal Massawe Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="page-shell">
+    <header class="page-header">
+      <div>
+        <p class="eyebrow">Personal Portfolio</p>
+        <h1>Faisal Adnan Massawe</h1>
+        <p class="intro">
+          I am a student at the University of Dar es Salaam (UDSM), pursuing a Bachelor of Science in Business
+          Information Technology from COICT. I want to build strong skills in business and technology and create digital
+          solutions for real financial problems.
+        </p>
+      </div>
+      <div class="header-actions">
+        <button id="themeToggleBtn" type="button">Switch to Dark Mode</button>
+      </div>
+    </header>
+
+    <section id="skills" class="card">
+      <div class="section-title">
+        <h2>Skills</h2>
+      </div>
+      <ul class="skills-list">
+        <li class="skill-item">
+          <button type="button" class="skill-toggle" aria-expanded="false">Driving</button>
+          <p class="skill-detail hidden">I am comfortable driving in the city and on longer journeys with confidence and care.</p>
+        </li>
+        <li class="skill-item">
+          <button type="button" class="skill-toggle" aria-expanded="false">Teaching</button>
+          <p class="skill-detail hidden">I enjoy helping classmates learn new topics and explaining ideas clearly.</p>
+        </li>
+        <li class="skill-item">
+          <button type="button" class="skill-toggle" aria-expanded="false">Microsoft Word &amp; Excel</button>
+          <p class="skill-detail hidden">I use Word for reports and Excel for organizing data, formulas, and charts.</p>
+        </li>
+        <li class="skill-item">
+          <button type="button" class="skill-toggle" aria-expanded="false">Research</button>
+          <p class="skill-detail hidden">I gather information carefully, analyze sources, and present findings clearly.</p>
+        </li>
+      </ul>
+    </section>
+
+    <section id="education" class="card">
+      <div class="section-title">
+        <h2>Education</h2>
+        <button id="sortYearBtn" type="button">Sort by Year ↑</button>
+      </div>
+      <table class="education-table">
+        <thead>
+          <tr>
+            <th>Education Level</th>
+            <th>School</th>
+            <th>Year</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr data-year="2015">
+            <td>Primary education</td>
+            <td>Mount Meru Primary School</td>
+            <td>2015</td>
+          </tr>
+          <tr data-year="2019">
+            <td>Secondary education</td>
+            <td>Tengeru Boys Secondary School</td>
+            <td>2019</td>
+          </tr>
+          <tr data-year="2023">
+            <td>Advanced Level education</td>
+            <td>St. Mary Goreti Secondary School</td>
+            <td>2023</td>
+          </tr>
+          <tr data-year="2025">
+            <td>University education</td>
+            <td>University of Dar es Salaam</td>
+            <td>2025-present</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section id="hobbies" class="card">
+      <div class="section-title">
+        <h2>Hobbies &amp; Interests</h2>
+      </div>
+      <div class="hobby-list">
+        <article class="hobby-card">
+          <h3>Reading</h3>
+          <p class="hobby-text collapsed">
+            I love reading widely, especially books about technology, business, history, and personal development.
+            When a story or idea grabs my attention, I keep reading until I fully understand the concept.
+          </p>
+          <button type="button" class="hobby-toggle">Read More</button>
+        </article>
+
+        <article class="hobby-card">
+          <h3>Watching documentaries</h3>
+          <p class="hobby-text collapsed">
+            Documentaries help me learn about finance, science, culture, and real-world stories.
+            I find it inspiring to see how different people solve problems and build new ideas.
+          </p>
+          <button type="button" class="hobby-toggle">Read More</button>
+        </article>
+
+        <article class="hobby-card">
+          <h3>Football &amp; Swimming</h3>
+          <p class="hobby-text collapsed">
+            Playing football and swimming keeps me active, improves my teamwork, and helps me stay focused.
+            These sports also teach discipline and healthy competition in a positive way.
+          </p>
+          <button type="button" class="hobby-toggle">Read More</button>
+        </article>
+      </div>
+    </section>
+
+    <section id="images" class="card">
+      <div class="section-title">
+        <h2>Image Gallery</h2>
+      </div>
+      <div class="images-grid">
+        <img src="c:\\Users\\doree\\Downloads\\person-holding-speech-official-event.jpg" alt="Profile image" class="lightbox-image">
+        <img src="c:\\Users\\doree\\Downloads\\person-holding-speech-official-event.jpg" alt="Activity image" class="lightbox-image">
+      </div>
+    </section>
+
+    <section id="links" class="card">
+      <div class="section-title">
+        <h2>Favourite links</h2>
+      </div>
+      <ul class="links-list">
+        <li><a href="https://m.youtube.com/watch?v=PKcXM-rK-A8&pp=ygUPYnVzaGlyaSBwb2RjYXN0" target="_blank" rel="noreferrer">YouTube - Bushiri podcast</a></li>
+        <li><a href="https://www.youtube.com/watch?v=k1eQOPCbWJk&list=RD73E0BnFs7S4" target="_blank" rel="noreferrer">YouTube playlist</a></li>
+        <li><a href="https://www.instagram.com/reel/DTPtT4JiDyn/?igsh=bXRhM2t0YWNiMjdy" target="_blank" rel="noreferrer">Instagram reel</a></li>
+        <li><a href="https://www.instagram.com/?hl=en" target="_blank" rel="noreferrer">Instagram</a></li>
+        <li><a href="https://www.tiktok.com/en/" target="_blank" rel="noreferrer">TikTok</a></li>
+        <li><a href="https://web.whatsapp.com/" target="_blank" rel="noreferrer">WhatsApp</a></li>
+      </ul>
+    </section>
+  </div>
+
+  <button id="topBtn" class="top-btn hidden" type="button" aria-label="Scroll to top">↑ Top</button>
+
+  <div id="lightbox" class="lightbox hidden" role="dialog" aria-modal="true" aria-label="Image preview">
+    <button id="lightboxCloseBtn" class="lightbox-close" aria-label="Close image preview">×</button>
+    <img id="lightboxImg" alt="Preview image">
+  </div>
+
+  <script src="script (1).js"></script>
+</body>
+</html>

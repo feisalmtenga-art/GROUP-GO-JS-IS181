@@ -1,0 +1,143 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ansigar Amos Portfolio</title>
+    <link rel="stylesheet" href="ansigar.css">
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="page-header">
+        <div>
+          <h3>Ansigar Amos Martin</h3>
+          <p class="intro">
+            I am a UDSM student studying Bachelor of Science in Business Information Technology.
+            I enjoy creativity, communication, and building digital content. I am always learning new
+            skills and exploring opportunities for growth.
+          </p>
+        </div>
+        <button id="themeToggleBtn" type="button">Switch to Dark Mode</button>
+      </header>
+
+      <section class="card">
+        <div class="section-header">
+          <h3 class="section-title">Skills</h3>
+        </div>
+        <ul class="skills-list">
+          <li class="skill-item">
+            <button type="button" class="skill-toggle" aria-expanded="false">Studying</button>
+            <p class="skill-detail hidden">I work consistently to understand new topics and keep up with course material.</p>
+          </li>
+          <li class="skill-item">
+            <button type="button" class="skill-toggle" aria-expanded="false">Car driving</button>
+            <p class="skill-detail hidden">I am comfortable driving safely for personal trips and errands.</p>
+          </li>
+          <li class="skill-item">
+            <button type="button" class="skill-toggle" aria-expanded="false">Swimming</button>
+            <p class="skill-detail hidden">Swimming helps me stay fit, focused, and balanced in my studies.</p>
+          </li>
+          <li class="skill-item">
+            <button type="button" class="skill-toggle" aria-expanded="false">Graphic design</button>
+            <p class="skill-detail hidden">I enjoy creating visuals and learning how design supports communication.</p>
+          </li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <div class="section-header">
+          <h3 class="section-title">Education</h3>
+          <button id="sortYearBtn" type="button">Sort by Year ↑</button>
+        </div>
+        <table class="education-table">
+          <thead>
+            <tr>
+              <th>Level</th>
+              <th>School</th>
+              <th>Year</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Bachelor degree</td>
+              <td>UDSM</td>
+              <td>2025-</td>
+            </tr>
+            <tr>
+              <td>Advanced secondary</td>
+              <td>Lyamungo</td>
+              <td>2023-2025</td>
+            </tr>
+            <tr>
+              <td>Ordinary secondary</td>
+              <td>Mawenzi</td>
+              <td>2019-2022</td>
+            </tr>
+            <tr>
+              <td>Primary</td>
+              <td>Kibo</td>
+              <td>2012-2018</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section class="card">
+        <div class="section-header">
+          <h3 class="section-title">Hobbies</h3>
+        </div>
+        <div class="hobby-list">
+          <article class="hobby-card">
+            <h4>Sports</h4>
+            <p class="hobby-text collapsed">I enjoy playing sports and exercising to stay fit, active, and mentally sharp while studying at UDSM.</p>
+            <button type="button" class="hobby-toggle">Read More</button>
+          </article>
+          <article class="hobby-card">
+            <h4>Reading</h4>
+            <p class="hobby-text collapsed">I read books and articles to learn new ideas and understand the world better. Reading helps me build knowledge and develop strong communication skills.</p>
+            <button type="button" class="hobby-toggle">Read More</button>
+          </article>
+          <article class="hobby-card">
+            <h4>Gaming</h4>
+            <p class="hobby-text collapsed">Gaming is a fun way to relax and practice strategy. I enjoy playing FIFA Mobile and NBA 2K as my favorite games for downtime.</p>
+            <button type="button" class="hobby-toggle">Read More</button>
+          </article>
+        </div>
+      </section>
+
+      <section class="card">
+        <div class="section-header">
+          <h3 class="section-title">Profile Images</h3>
+        </div>
+        <div class="images-grid">
+          <div class="img-container">
+            <img src="IMAGE/IMG-20260504-WA0057.jpg" alt="Profile photo" class="lightbox-image profile-image">
+          </div>
+          <div class="img-container">
+            <img src="IMAGE/IMG-20260504-WA0057.jpg" alt="Profile activity" class="lightbox-image profile-image">
+          </div>
+        </div>
+      </section>
+
+      <section class="card">
+        <div class="section-header">
+          <h3 class="section-title">Favourite Links</h3>
+        </div>
+        <ul class="favorite-links">
+          <li><a href="https://www.youtube.com/watch?v=k1eQOPCbWJk&list=RD73E0BnFs7S4" target="_blank" rel="noreferrer">YouTube Course Video</a></li>
+          <li><a href="https://www.instagram.com/?hl=en" target="_blank" rel="noreferrer">Instagram</a></li>
+          <li><a href="https://www.tiktok.com/en/" target="_blank" rel="noreferrer">TikTok</a></li>
+        </ul>
+      </section>
+    </div>
+
+    <button id="topBtn" class="hidden" type="button" aria-label="Scroll to top">↑ Top</button>
+
+    <div id="lightbox" class="lightbox hidden" role="dialog" aria-modal="true" aria-label="Image preview">
+      <button id="lightboxCloseBtn" class="lightbox-close" aria-label="Close image preview">×</button>
+      <img id="lightboxImg" alt="Preview image">
+    </div>
+
+    <script src="ansigar (1).js"></script>
+  </body>
+</html>

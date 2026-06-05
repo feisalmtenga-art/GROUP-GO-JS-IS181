@@ -1,0 +1,136 @@
+ body {
+                background: linear-gradient(135deg, #02194c, #000000);
+                color: #479860;
+                min-height: 100vh;
+                margin: 0;
+                padding: 20px;
+                font-family: High Tower Text;
+            }
+            h1, h2 {
+                text-align: center;
+                color: #d9e0e5;
+            }
+            .container {
+                max-width: 1000px;
+                margin: 0 auto;
+            }
+            table {
+                width: 100%;
+                border-collapse: collapse;
+                background: rgba(255, 255, 255, 0.1);
+                border: 1px solid rgba(255, 255, 255, 0.18);
+                box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+                border-radius: 12px;
+                overflow: hidden;
+                margin: 30px 0;
+            }
+            th, td {
+                padding: 15px;
+                border: 1px solid rgba(255, 255, 255, 0.12);
+                text-align: left;
+                transition: background 0.2s ease, color 0.2s ease;
+            }
+            th {
+                background: rgba(255, 255, 255, 0.15);
+                color: #d9e0e5;
+                text-transform: uppercase;
+                letter-spacing: 0.05em;
+                font-weight: 600;
+            }
+            tbody tr:nth-child(even) td {
+                background: rgba(255, 255, 255, 0.06);
+            }
+            tbody tr:hover td {
+                background: rgba(255, 255, 255, 0.14);
+                color: #ffffff;
+            }
+            a {
+                color: #82c0ff;
+                text-decoration: none;
+                transition: color 0.2s ease;
+            }
+            a:hover {
+                color: #d9e0e5;
+                text-decoration: underline;
+            }
+            .group-info {
+                background: rgba(255, 255, 255, 0.08);
+                padding: 20px;
+                border-radius: 12px;
+                border: 1px solid rgba(255, 255, 255, 0.18);
+                margin: 20px 0;
+                text-align: center;
+            }
+            .group-info h3 {
+                color: #d9e0e5;
+                margin: 10px 0;
+            }
+            .group-info p {
+                color: #82c0ff;
+                margin: 8px 0;
+            }
+            .form-group {
+                margin: 20px 0;
+            }
+            .form-group label {
+                display: block;
+                margin-bottom: 8px;
+                color: #d9e0e5;
+                font-weight: 600;
+            }
+            .form-group input,
+            .form-group textarea {
+                width: 100%;
+                padding: 12px;
+                border: 2px solid rgba(255, 255, 255, 0.2);
+                border-radius: 6px;
+                background: rgba(255, 255, 255, 0.05);
+                color: #d9e0e5;
+                font-family: inherit;
+                font-size: 14px;
+                transition: border-color 0.2s ease;
+                box-sizing: border-box;
+            }
+            .form-group input:focus,
+            .form-group textarea:focus {
+                outline: none;
+                border-color: #82c0ff;
+                background: rgba(255, 255, 255, 0.08);
+            }
+            .form-group textarea {
+                resize: vertical;
+                min-height: 120px;
+            }
+            .error-message {
+                color: #e74c3c;
+                font-size: 12px;
+                margin-top: 4px;
+                display: none;
+            }
+            .submit-btn {
+                background: #479860;
+                color: #ffffff;
+                padding: 12px 30px;
+                border: none;
+                border-radius: 6px;
+                font-weight: 600;
+                cursor: pointer;
+                transition: background 0.2s ease, transform 0.1s ease;
+            }
+            .submit-btn:hover {
+                background: #5a9e77;
+                transform: translateY(-2px);
+            }
+            #form-success {
+                display: none;
+                background: rgba(72, 187, 120, 0.2);
+                color: #68d391;
+                padding: 15px;
+                border-radius: 6px;
+                margin: 20px 0;
+                text-align: center;
+                border: 1px solid #68d391;
+            }
+             small{
+            color: red;
+        }

@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8">
+    <meta charset="UTF-8">
+    <title>Feisal - Portfolio</title>
+    <link rel="stylesheet" href="feisal.css">
+     
+     </style>
+  </head>
+  <body>
+
+    <!-- ── FEATURE 6: Dark/Light Mode Button (in header area) ── -->
+    <button id="mode-toggle-btn">Light Mode</button>
+
+    <!-- SECTION 1: INTRODUCTION -->
+    <div class="section">
+      PERSONAL PORTFOLIO
+      <h4>FEISAL MAHAMOUD AHMED</h4>
+      <hr>
+      <p>
+        Welcome to my personal portfolio. I am FEISAL MAHAMOUD AHMED, a dedicated student
+        at the University of Dar es Salaam, pursuing a Bachelor of Science in Business
+        Information Technology (BSc BIT) at the College of Information and Communication
+        Technologies (CoICT). This platform showcases my academic journey, skills, and
+        growing experience in the field of information technology and business. I am
+        passionate about using technology to solve real-world business challenges, and I
+        am continuously building my knowledge in areas such as software development, data
+        management, and systems analysis.
+      </p>
+    </div>
+
+    <!-- SECTION 2: SKILLS — Feature 1: click to expand/collapse details -->
+    <div class="section">
+      SKILLS
+      <p style="font-size:0.85em; color:#82c0ff; border:none; padding:0;">
+        Click any skill to see more details
+      </p>
+      <ul>
+
+        <li class="skill-item">
+          <span class="skill-name"> Swimming</span>
+          <span class="skill-arrow">click</span>
+          <div class="skill-details hidden">
+            I have been swimming since primary school. I enjoy both freestyle and breaststroke
+            styles, and I regularly swim to stay fit and active.
+          </div>
+        </li>
+
+        <li class="skill-item">
+          <span class="skill-name"> Gaming</span>
+          <span class="skill-arrow">click</span>
+          <div class="skill-details hidden">
+            I enjoy strategy and football games. I am particularly skilled at eFootball
+            and mobile strategy games, which sharpen my quick decision-making.
+          </div>
+        </li>
+
+        <li class="skill-item">
+          <span class="skill-name"> Dancing</span>
+          <span class="skill-arrow">click</span>
+          <div class="skill-details hidden">
+            I love Bongo Flava and Afrobeats dance styles. Dancing is my way of expressing
+            creativity and enjoying cultural music from Tanzania and East Africa.
+          </div>
+        </li>
+
+        <li class="skill-item">
+          <span class="skill-name"> Cooking</span>
+          <span class="skill-arrow">click</span>
+          <div class="skill-details hidden">
+            I can prepare various Tanzanian dishes including pilau, biryani, and ugali.
+            Cooking is a passion I inherited from my family and I enjoy experimenting
+            with new recipes.
+          </div>
+        </li>
+
+      </ul>
+      <br>
+    </div>
+
+    <!-- SECTION 3: EDUCATION TABLE — Feature 2: sort by Year -->
+    <div class="section">
+      EDUCATION TABLE
+      <button id="sort-year-btn">Sort by Year ▲</button>
+      <table id="education-table" border="1">
+        <thead>
+          <tr>
+            <th>EDUCATION LEVEL</th>
+            <th>SCHOOL</th>
+            <th>YEAR</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Primary Education</td>
+            <td>EBENEZER PRIMARY SCHOOL</td>
+            <td>2018</td>
+          </tr>
+          <tr>
+            <td>Secondary Education</td>
+            <td>MAWENZI SECONDARY SCHOOL</td>
+            <td>2022</td>
+          </tr>
+          <tr>
+            <td>Advanced Level</td>
+            <td>SOKOINE MEMORIAL HIGH SCHOOL</td>
+            <td>2025</td>
+          </tr>
+          <tr>
+            <td>University</td>
+            <td>UNIVERSITY OF DAR ES SALAAM</td>
+            <td>2025</td>
+          </tr>
+        </tbody>
+      </table>
+      <br>
+    </div>
+
+    <!-- SECTION 4: HOBBIES — Feature 3: Read More / Read Less -->
+    <div class="section">
+      HOBBIES AND INTERESTS
+      <ul>
+
+        <li class="hobby-item"
+            data-short="I love singing Bongo Flava songs in my free time..."
+            data-full="I love singing Bongo Flava songs in my free time. Music is a big part of my life and I enjoy both listening and performing. I often sing at family gatherings and university events, and I hope to record a song one day.">
+          <span class="hobby-text">I love singing Bongo Flava songs in my free time...</span>
+          <button class="read-toggle">Read More</button>
+        </li>
+
+        <li class="hobby-item"
+            data-short="Dancing is one of my favourite ways to have fun and stay active..."
+            data-full="Dancing is one of my favourite ways to have fun and stay active. I enjoy Afrobeats and traditional Tanzanian dances. I have performed at school events and find dancing a great way to connect with my culture and meet new people.">
+          <span class="hobby-text">Dancing is one of my favourite ways to have fun and stay active...</span>
+          <button class="read-toggle">Read More</button>
+        </li>
+
+        <li class="hobby-item"
+            data-short="Cooking is a hobby I am deeply passionate about..."
+            data-full="Cooking is a hobby I am deeply passionate about. I enjoy preparing Tanzanian dishes such as pilau, biryani, and coconut fish. I love trying new recipes and often cook for my family and friends during weekends and holidays.">
+          <span class="hobby-text">Cooking is a hobby I am deeply passionate about...</span>
+          <button class="read-toggle">Read More</button>
+        </li>
+
+        <li class="hobby-item"
+            data-short="Swimming keeps me physically fit and mentally refreshed..."
+            data-full="Swimming keeps me physically fit and mentally refreshed. I swim regularly at the university pool and find it a great stress reliever after long days of studying. I have been swimming since I was 10 years old and I enjoy both recreational and competitive swimming.">
+          <span class="hobby-text">Swimming keeps me physically fit and mentally refreshed...</span>
+          <button class="read-toggle">Read More</button>
+        </li>
+
+        <li class="hobby-item"
+            data-short="Gaming is how I unwind and challenge my strategic thinking..."
+            data-full="Gaming is how I unwind and challenge my strategic thinking. I play eFootball competitively and enjoy mobile strategy games. Gaming has taught me teamwork, patience, and quick decision-making skills that I apply in my academic work as well.">
+          <span class="hobby-text">Gaming is how I unwind and challenge my strategic thinking...</span>
+          <button class="read-toggle">Read More</button>
+        </li>
+
+      </ul>
+      <br>
+    </div>
+
+    <!-- SECTION 5: IMAGES — Feature 4: Lightbox on click -->
+    <div class="section">
+      PERSONAL IMAGES
+      <p style="font-size:0.85em; color:#82c0ff; border:none; padding:0;">
+        Click any image to view it full screen
+      </p>
+      <table border="1">
+        <tr>
+          <th><img class="gallery-img" src="IMAGE/me.jpeg"
+                   alt="ME" width="250" height="250"></th>
+          <th><img class="gallery-img"
+                   src="IMAGE/WhatsApp Image 2026-05-01 at 5.26.30 PM.jpeg"
+                   alt="MOM" width="250" height="250"></th>
+          <th><img class="gallery-img"
+                   src="IMAGE/WhatsApp Image 2026-05-01 at 5.24.19 PM.jpeg"
+                   alt="AUNT" width="250" height="250"></th>
+          <th><img class="gallery-img" src="IMAGE/MAMDOG.jpeg"
+                   alt="AUNTY" width="250" height="250"></th>
+        </tr>
+        <tr>
+          <td>ME</td>
+          <td>MOM</td>
+          <td>AUNT</td>
+          <td>AUNTY</td>
+        </tr>
+      </table>
+      <br>
+    </div>
+
+    <!-- SECTION 6: FAVOURITE LINKS -->
+    <div class="section">
+      FAVOURITE LINKS
+      <table border="1">
+        <tr>
+          <td><a href="https://www.youtube.com/watch?v=k1eQOPCbWJk&list=RD73E0BnFs7S4">YouTube</a></td>
+          <td><a href="https://www.youtube.com/watch?v=k1eQOPCbWJk&list=RD73E0BnFs7S4">
+            <img src="IMAGE/youtube.jpeg" width="100" height="100" alt="YouTube"></a></td>
+          <td><a href="https://www.instagram.com/?hl=en">Instagram</a></td>
+          <td><a href="https://www.instagram.com/?hl=en">
+            <img src="IMAGE/instagram.png" width="100" height="100" alt="Instagram"></a></td>
+          <td><a href="https://www.tiktok.com/en/">TikTok</a></td>
+          <td><a href="https://www.tiktok.com/en/">
+            <img src="IMAGE/tiktok.png" width="100" height="100" alt="TikTok"></a></td>
+          <td><a href="https://web.whatsapp.com/">WhatsApp</a></td>
+          <td><a href="https://web.whatsapp.com/">
+            <img src="IMAGE/whatsapp.jpeg" width="100" height="100" alt="WhatsApp"></a></td>
+        </tr>
+      </table>
+    </div>
+
+    <button id="scroll-top-btn" title="Back to top">↑</button>
+
+  
+
+  </body>
+   <script src="feisal-1.js" defer></script>
+</html>

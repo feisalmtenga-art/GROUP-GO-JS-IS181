@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Portfolio</title>
+    <link rel="stylesheet" href="STELLA.css">
+</head>
+<body>
+    <div class="page-top">
+        <button id="modeToggle" type="button">Dark Mode</button>
+    </div>
+
+    <header>
+        <h1>WELCOME TO MY PAGE</h1>
+        <h1>STELLA JACKSON</h1>
+    </header>
+
+    <section>
+        <h2>1. Personal information</h2>
+        <p>
+            I am a first year student at the University of Dar es Salaam pursuing the bachelor
+            of business in information technology. The goals of studying this course are to increase knowledge about web programming, graphic design, and hardware and software development. And finally to see where my career in programming and development will end up.
+        </p>
+    </section>
+
+    <section id="skills-section">
+        <h2>2. My skills</h2>
+        <ul class="interactive-list">
+            <li>
+                <button type="button" class="info-button" aria-expanded="false">program developer</button>
+                <div class="info-inline hidden"><strong>Program Developer</strong><p>I enjoy coding apps, designing features, and building useful solutions for people.</p></div>
+            </li>
+            <li>
+                <button type="button" class="info-button" aria-expanded="false">web developer</button>
+                <div class="info-inline hidden"><strong>Web Developer</strong><p>I coordinate tasks, help teammates, and keep project work organized and on track.</p></div>
+            </li>
+            <li>
+                <button type="button" class="info-button" aria-expanded="false">plaiting hair</button>
+                <div class="info-inline hidden"><strong>Plaiting Hair</strong><p>I like creating neat and creative hairstyles for friends and family in my free time.</p></div>
+            </li>
+            <li>
+                <button type="button" class="info-button" aria-expanded="false">watching movie</button>
+                <div class="info-inline hidden"><strong>Watching Movies</strong><p>I relax by watching films, learning new stories, and finding inspiration for design and storytelling.</p></div>
+            </li>
+        </ul>
+    </section>
+
+    <section id="education-section">
+        <h3>3. Education information</h3>
+        <button id="sortYearBtn" type="button" class="sort-button">Sort by Year ↑</button>
+        <table id="educationTable" border="1">
+            <thead>
+                <tr>
+                    <th>Institution / schools</th>
+                    <th>Degree / levels</th>
+                    <th>Year</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>The University of Dar es Salaam</td>
+                    <td>First year</td>
+                    <td>2025/2026</td>
+                </tr>
+                <tr>
+                    <td>Bwiru Girls</td>
+                    <td>High school</td>
+                    <td>2025</td>
+                </tr>
+                <tr>
+                    <td>Bogwe</td>
+                    <td>Secondary school</td>
+                    <td>2022</td>
+                </tr>
+                <tr>
+                    <td>Bogwe</td>
+                    <td>Primary school</td>
+                    <td>2018</td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+
+    <section id="hobbies-section">
+        <h4>4. My hobbies</h4>
+        <ul class="interactive-list">
+            <li>
+                <button type="button" class="info-button" aria-expanded="false">driving knowledge</button>
+                <div class="info-inline hidden"><strong>Driving Knowledge</strong><p>I enjoy learning more about driving, road rules, and planning safe journeys.</p></div>
+            </li>
+            <li>
+                <button type="button" class="info-button" aria-expanded="false">cooking</button>
+                <div class="info-inline hidden"><strong>Cooking</strong><p>Cooking is how I express creativity and try new flavors from around the world.</p></div>
+            </li>
+            <li>
+                <button type="button" class="info-button" aria-expanded="false">travelling to new places in the world</button>
+                <div class="info-inline hidden"><strong>Travelling</strong><p>I love visiting new places, meeting new people, and exploring new cultures.</p></div>
+            </li>
+        </ul>
+    </section>
+
+    <section id="image-section">
+        <h4>5. My image</h4>
+        <div class="image">
+              <img src="image/image.jpg" alt="Profile image">
+        </div>
+    </section>
+
+    <section>
+        <h4>6. My favourite links</h4>
+        <ul class="links">
+            <li><a href="https://www.youtube.com" target="_blank" rel="noopener noreferrer">YouTube</a></li>
+        </ul>
+    </section>
+
+    <form class="container">
+        <h3>7. Details</h3>
+        <label for="name">Name:</label><br>
+        <input type="text" id="name" name="name" placeholder="Last, Middle, First"><br><br>
+        <label for="email">Email:</label><br>
+        <input type="email" id="email" name="email" placeholder="example@gmail.com"><br>
+        <label for="password">Password:</label><br>
+        <input type="password" id="password" name="password"><br><br>
+        <button type="submit">Submit</button>
+    </form>
+
+    <button id="scrollUpBtn" class="scroll-top hidden" type="button">↑ Top</butt0n>
+<!-- lightbox removed -->
+    <script src="STELLA.js"></script>
+</body>
+</html>

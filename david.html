@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sir David Portfolio</title>
+    <link rel="stylesheet" href="david.css">
+    <script src="david effects.js" defer></script>
+    <script src="david reload.js" defer></script>
+</head>
+
+<body>
+    <div class="background">
+        <!-- Page Header with Title and Theme Toggle -->
+        <header class="page-header">
+            <div class="title-row">
+                <div>
+                    <h1>Sir David Portfolio</h1>
+                    <p>Explore my skills, education, hobbies, and favourite links.</p>
+                </div>
+                <button id="theme-toggle" class="theme-toggle" type="button">Light Mode</button>
+            </div>
+        </header>
+
+        <main>
+            <!-- Preface Section -->
+            <section class="content preface-section">
+                <h2>PREFACE</h2>
+                <p>My name is David Jerome Mbulinyingi and am 21 years old. I am a student at University of Dar es salaam, pursuing a degree in Business Information Technology. This portfolio is a reflection of my skills, education background, hobbies and my favourite links. I am a hardworking man and a self motivated person who is always eager to learn things that are new to me.</p>
+            </section>
+
+            <!-- Skills Section with Expandable Items -->
+            <section class="content skills-section">
+                <h2>Skills</h2>
+                <div class="skills-list">
+                    <div class="skill-item">
+                        <button type="button" class="skill-toggle">Basic computer skills</button>
+                        <p class="skill-details hidden">Microsoft Excel, Word, and PowerPoint: I use these tools to create reports, organize data, and present analysis clearly and professionally.</p>
+                    </div>
+                    <div class="skill-item">
+                        <button type="button" class="skill-toggle">Programming</button>
+                        <p class="skill-details hidden">HTML and C programming: I build web pages and write logic for basic applications while learning new syntax and problem solving techniques.</p>
+                    </div>
+                    <div class="skill-item">
+                        <button type="button" class="skill-toggle">Music director</button>
+                        <p class="skill-details hidden">I manage instrumental equalizing and music mixing to produce clean, balanced audio for performances and recordings.</p>
+                    </div>
+                    <div class="skill-item">
+                        <button type="button" class="skill-toggle">Basic car driving</button>
+                        <p class="skill-details hidden">Experienced with private vehicles and below 5 ton vehicles, including safe driving practices and routine vehicle inspection.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Education Section with Sortable Table -->
+            <section class="content education-section">
+                <h2>Education</h2>
+                <button id="sort-year-btn" class="sort-btn" type="button">Sort by Year ↑</button>
+                <table id="education-table">
+                    <thead>
+                        <tr>
+                            <th>EDUCATION LEVEL</th>
+                            <th>INSTITUTION</th>
+                            <th>REGION</th>
+                            <th>YEAR</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>University</td>
+                            <td>UDSM</td>
+                            <td>Dar es salaam</td>
+                            <td>2025-present</td>
+                        </tr>
+                        <tr>
+                            <td>A Level</td>
+                            <td>Pugu</td>
+                            <td>Dar es salaam</td>
+                            <td>2023-2025</td>
+                        </tr>
+                        <tr>
+                            <td>Basic car driving</td>
+                            <td>VETA</td>
+                            <td>Morogoro</td>
+                            <td>2023</td>
+                        </tr>
+                        <tr>
+                            <td>O Level</td>
+                            <td>Pugu</td>
+                            <td>Dar es salaam</td>
+                            <td>2019-2022</td>
+                        </tr>
+                        <tr>
+                            <td>Primary</td>
+                            <td>Uhuru</td>
+                            <td>Morogoro</td>
+                            <td>2012-2018</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </section>
+
+            <!-- Hobbies Section with Read More Toggles -->
+            <section class="content hobbies-section">
+                <h2>Hobbies</h2>
+                <div class="hobby-card">
+                    <p class="hobby-text"><span class="hobby-short">Music: winding up stress and relaxing</span><span class="hobby-full hidden"> while exploring new beats, learning mixing techniques and using music to stay motivated.</span></p>
+                    <button type="button" class="read-more-btn">Read More</button>
+                </div>
+                <div class="hobby-card">
+                    <p class="hobby-text"><span class="hobby-short">Jogging: networking with people and building up body fitness</span><span class="hobby-full hidden"> through regular runs and community activity.</span></p>
+                    <button type="button" class="read-more-btn">Read More</button>
+                </div>
+                <div class="hobby-card">
+                    <p class="hobby-text"><span class="hobby-short">Programming: knowing new coding skills and creating simple websites</span><span class="hobby-full hidden">, then improving them with better design and structure.</span></p>
+                    <button type="button" class="read-more-btn">Read More</button>
+                </div>
+                <div class="hobby-card">
+                    <p class="hobby-text"><span class="hobby-short">Travelling: exploring new places and searching for new opportunities</span><span class="hobby-full hidden"> while learning from new cultures and experiences.</span></p>
+                    <button type="button" class="read-more-btn">Read More</button>
+                </div>
+            </section>
+
+            <!-- Personal Image Section with Lightbox Trigger -->
+            <section class="content image-section">
+                <h2>PERSONAL IMAGE</h2>
+                <img class="personal-image lightbox-trigger" src="IMAGE/dons.jpeg" alt="David Jerome" width="340" height="350">
+            </section>
+
+            <!-- Favourite Links Section -->
+            <section class="content links-section">
+                <h2>FAVOURITE LINKS</h2>
+                <div class="link-container">
+                    <a href="https://www.youtube.com/" aria-label="YouTube"><img src="IMAGE/you.png" alt="YouTube" width="80" height="50"></a>
+                    <a href="https://www.instagram.com/" aria-label="Instagram"><img src="IMAGE/instagram.png" alt="Instagram" width="80" height="50"></a>
+                    <a href="https://www.tiktok.com/" aria-label="TikTok"><img src="IMAGE/tiktok.png" alt="TikTok" width="80" height="50"></a>
+                    <a href="https://www.google.com/" aria-label="Google"><img src="IMAGE/goog.jpeg" alt="Google" width="80" height="50"></a>
+                </div>
+            </section>
+
+            <!-- Scroll to Top Button -->
+            <button id="scroll-top-btn" class="scroll-top hidden" type="button">↑ Top</button>
+
+            <!-- Image Lightbox Modal -->
+            <div id="lightbox" class="lightbox hidden" role="dialog" aria-modal="true">
+                <div class="lightbox-overlay"></div>
+                <div class="lightbox-content">
+                    <button id="lightbox-close" class="lightbox-close" type="button" aria-label="Close">&times;</button>
+                    <img src="" alt="Expanded view" class="lightbox-img">
+                </div>
+            </div>
+        </main>
+
+        <!-- Footer -->
+        <footer>© 2026 David Jerome Mbulinyingi. All rights reserved.</footer>
+    </div>
+</body>
+</html>

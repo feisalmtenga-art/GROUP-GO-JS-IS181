@@ -1,0 +1,111 @@
+ body {
+      background: linear-gradient(135deg, #02194c, #000000);
+      color: #479860;
+      min-height: 100vh;
+      margin: 0;
+      padding: 20px;
+      font-family: High Tower Text;
+      counter-reset: section;
+    }
+    h1 {
+      color: #d9e0e5;
+      text-align: center;
+      margin: 20px 0;
+    }
+    h3 {
+      color: #d9e0e5;
+      text-align: center;
+      margin: 20px 0;
+    }
+    p, li, td {
+      color: #cad3de;
+    }
+    hr {
+      border: 0;
+      border-top: 1px solid rgb(77, 119, 52);
+      margin: 20px 0;
+    }
+    header {
+      background: rgba(236, 231, 231, 0.05);
+      padding: 20px;
+      border-radius: 12px;
+      margin: 20px 0;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+    }
+    header p {
+      color: #335f8a;
+      line-height: 1.6;
+      text-align: justify;
+    }
+    nav {
+      margin: 20px 0;
+      padding: 20px;
+      background: rgba(255, 255, 255, 0.05);
+      border-radius: 12px;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+    }
+    nav ol {
+      list-style: none;
+      counter-reset: nav-item;
+      padding: 0;
+    }
+    nav li {
+      list-style: none;
+      counter-increment: nav-item;
+      margin: 8px ;
+    }
+    nav li::before {
+      content: counter(nav-item);
+      display: inline-block;
+      width: 25px;
+      height: 25px;
+      background: #479860;
+      color: #ffffff;
+      border-radius: 1%;
+      text-align: center;
+      line-height: 25px;
+      margin-right: 10px;
+      font-weight: bold;
+      font-size: 14px;
+    }
+    nav a {
+      color: #82b3e4;
+      text-decoration: none;
+      font-weight: 600;
+      transition: color 2s ease, transform 2s ease;
+    }
+    nav a:hover {
+      color: #d9e0e5;
+      text-decoration: underline;
+      transform: translateY(-1px);
+    }
+    section p {
+      color: #82c0ff;
+      line-height: 1.6;
+      text-align: justify;
+      border-left: 4px solid rgba(50, 78, 121, 0.8);
+      padding-left: 14px;
+      margin: 16px 0;
+    }
+
+    img {
+      border-radius: 8px;
+      max-width: 100%;
+      border: 1px solid rgba(103, 92, 201, 0.865);
+      box-shadow: 0 8px 18px rgba(0, 0, 0, 0.3);
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
+      display: block;
+      margin: 20px auto;
+    }
+    img:hover {
+      transform: translateY(-3px) scale(1.02);
+      box-shadow: 0 12px 24px rgba(0, 0, 0, 0.35);
+    }footer{
+        text-align: center;
+        padding: 15px;
+        font-family: 'Times New Roman', Times, serif;
+        border-top: 1px solid wheat;
+        margin-top: 20px;
+        padding: 20px;
+    }
+   
